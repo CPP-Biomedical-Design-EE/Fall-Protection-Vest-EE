@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "LTC3111EDEPBF") (type "KiCad") (uri "${KIPRJMOD}/../BioSystem9VInput/libraries/LTC3111EDEPBF.pretty") (options "") (descr ""))
+  (lib (name "LT1376CS8-5_PBF") (type "KiCad") (uri "${KIPRJMOD}/../BioSystem9VInput/libraries/LT1376CS8-5_PBF.pretty") (options "") (descr ""))
+)
